@@ -1,7 +1,39 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-app=false --import-alias=\"@/*\" --use-npm --no-turbopack)"
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-app=false --import-alias=\"@/*\" --use-npm --no-turbopack)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); const matches = Object.keys\\(l\\).filter\\(k => k.toLowerCase\\(\\).includes\\('instagram'\\)\\); console.log\\(matches\\);\")",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); const matches = Object.keys\\(l\\).filter\\(k => k.toLowerCase\\(\\).includes\\('external'\\) || k.toLowerCase\\(\\).includes\\('link'\\)\\).slice\\(0,10\\); console.log\\(matches\\);\")",
+      "Bash(npx next:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/atelier-camille/blog)",
+      "Bash(curl -s http://localhost:3000/atelier-camille/blog)",
+      "Bash(mkdir -p \"C:/Users/khali/coiffeur-pack/app/keystatic/[[...params]]\")",
+      "Bash(mkdir -p \"C:/Users/khali/coiffeur-pack/app/api/keystatic/[...params]\")",
+      "Bash(node -e \"const k = require\\('@keystatic/next/ui/app'\\); console.log\\(Object.keys\\(k\\)\\)\")",
+      "Bash(taskkill /PID 29592 /F)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/keystatic)",
+      "Bash(curl -s http://localhost:3000/keystatic)",
+      "Bash(node -e \"try { const m = require\\('@keystatic/next/ui'\\); console.log\\('ui:', Object.keys\\(m\\)\\); } catch\\(e\\) { console.log\\('no ui'\\); } try { const m = require\\('@keystatic/next'\\); console.log\\('next:', Object.keys\\(m\\)\\); } catch\\(e\\) { console.log\\('no next'\\); }\")",
+      "Bash(node -e ':*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/atelier-camille)",
+      "Bash(node -e \"const d = require\\('./content/salons/atelier-camille/index.json'\\); console.log\\('nom:', JSON.stringify\\(d.nom\\)\\)\")",
+      "Bash(taskkill //PID 29592 //F)",
+      "Bash(curl http://localhost:3000/atelier-camille/blog -s -o /tmp/blogpage.html)",
+      "Bash(powershell -Command \"Invoke-WebRequest -Uri 'http://localhost:3000/atelier-camille/blog' -UseBasicParsing | Select-Object -ExpandProperty Content\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/atelier-camille/blog/coupe-tendance-rennes-2025)",
+      "Bash(node:*)",
+      "Bash(powershell:*)",
+      "Bash(grep -rn \"window\\\\.\\\\|document\\\\.\\\\|localStorage\" C:/Users/khali/coiffeur-pack/components/salon/*.tsx)",
+      "Bash(tasklist //FI \"IMAGENAME eq node.exe\" //FO CSV)",
+      "Bash(taskkill:*)",
+      "Bash(grep -oE '.{0,60}error.{0,60}')",
+      "Bash(curl:*)",
+      "Bash(gh auth:*)",
+      "Bash(npx vercel:*)",
+      "Bash(gh repo:*)"
     ]
   }
 }
